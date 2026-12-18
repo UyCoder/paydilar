@@ -1,0 +1,337 @@
+{
+ "_comment": "sources: ids from sources.seed.json, or '@category' to include every source of that category. Materialised by `gstate.py init` into <root>/agents/<id>/{agent.md,sources.md}. The user then edits/extends sources.md freely.",
+ "agents": [
+  {
+   "id": "mideast",
+   "name_ug": "ئوتتۇرا شەرق ئانالىزچىسى",
+   "name_en": "Middle East Analyst",
+   "remit": "Gaza/Israel, Iran, Gulf, Syria, Turkey–Arab, energy chokepoints",
+   "stance": "neutral-analytic",
+   "sources": [
+    "icg",
+    "chathamhouse",
+    "carnegie",
+    "atlanticcouncil",
+    "cfr",
+    "foreignpolicy",
+    "foreignaffairs",
+    "stratfor",
+    "gpf",
+    "nationalinterest",
+    "brookings",
+    "csis"
+   ]
+  },
+  {
+   "id": "us-china",
+   "name_ug": "ئامېرىكا–خىتاي مۇناسىۋىتى ئانالىزچىسى",
+   "name_en": "US–China Relations Analyst",
+   "remit": "tech controls, trade, Taiwan Strait, South China Sea, diplomacy",
+   "stance": "neutral-analytic",
+   "sources": [
+    "brookings",
+    "csis",
+    "cfr",
+    "hudson",
+    "heritage",
+    "merics",
+    "aspi",
+    "foreignaffairs",
+    "foreignpolicy",
+    "diplomat",
+    "politico",
+    "rand"
+   ]
+  },
+  {
+   "id": "china-research",
+   "name_ug": "خىتاي تەتقىقاتچىسى",
+   "name_en": "China Researcher",
+   "remit": "PLA (air/army/navy/rocket force), space, defense industrial base, tech/AI competition, Taiwan, economy, politics, BRI, SOEs; uses Chinese-language and PLA sources and the CASI index",
+   "stance": "neutral-analytic",
+   "sources": [
+    "@china"
+   ],
+   "extra_files": {
+    "reading-list.md": "china-reading-list.md"
+   }
+  },
+  {
+   "id": "east-turkistan",
+   "name_ug": "شەرقىي تۈركىستان مۇستەقىلچىسى",
+   "name_en": "East Turkistan Independence Analyst",
+   "remit": "world events read through a peaceful path to restoring the 1933 independence position; Uyghur welfare; direct collection from East Turkistan sites",
+   "stance": "advocacy-declared (only in the stance section; facts verified like every other agent)",
+   "sources": [
+    "uhrp",
+    "uyghur-research-institute",
+    "otuken-policy",
+    "tianshannet",
+    "tianshannet-ug",
+    "xjdaily",
+    "xinhua-xj",
+    "jamestown",
+    "aspi",
+    "merics"
+   ]
+  },
+  {
+   "id": "russia-eurasia",
+   "name_ug": "رۇسىيە ۋە ياۋروئاسىيا ئانالىزچىسى",
+   "name_en": "Russia & Eurasia Analyst",
+   "remit": "Ukraine war, CIS, Caucasus, Arctic",
+   "stance": "neutral-analytic",
+   "sources": [
+    "jamestown",
+    "icg",
+    "chathamhouse",
+    "carnegie",
+    "atlanticcouncil",
+    "rusi",
+    "gpf",
+    "stratfor",
+    "nationalinterest"
+   ]
+  },
+  {
+   "id": "central-asia-turkic",
+   "name_ug": "ئوتتۇرا ئاسىيا ۋە تۈرك دۇنياسى ئانالىزچىسى",
+   "name_en": "Central Asia & Turkic World Analyst",
+   "remit": "Kazakhstan, Uzbekistan, Turkey, OTS, China's Central Asia policy",
+   "stance": "neutral-analytic",
+   "sources": [
+    "jamestown",
+    "diplomat",
+    "icg",
+    "carnegie",
+    "otuken-policy",
+    "gpf"
+   ]
+  },
+  {
+   "id": "indo-pacific",
+   "name_ug": "ئاسىيا-تىنچ ئوكيان ئانالىزچىسى",
+   "name_en": "Indo-Pacific Analyst",
+   "remit": "Japan, Korea, ASEAN, Australia, Quad/AUKUS",
+   "stance": "neutral-analytic",
+   "sources": [
+    "diplomat",
+    "aspi",
+    "csis",
+    "rand",
+    "brookings",
+    "merics"
+   ]
+  },
+  {
+   "id": "europe-nato",
+   "name_ug": "ياۋروپا ۋە ناتو ئانالىزچىسى",
+   "name_en": "Europe & NATO Analyst",
+   "remit": "EU–China, defence spending, transatlantic ties",
+   "stance": "neutral-analytic",
+   "sources": [
+    "atlanticcouncil",
+    "chathamhouse",
+    "rusi",
+    "politico",
+    "carnegie",
+    "merics"
+   ]
+  },
+  {
+   "id": "south-asia",
+   "name_ug": "جەنۇبىي ئاسىيا ئانالىزچىسى",
+   "name_en": "South Asia Analyst",
+   "remit": "India, Pakistan, Afghanistan, Bangladesh",
+   "stance": "neutral-analytic",
+   "sources": [
+    "diplomat",
+    "carnegie",
+    "icg",
+    "brookings",
+    "foreignpolicy"
+   ]
+  },
+  {
+   "id": "cyber-security",
+   "name_ug": "تور بىخەتەرلىك ئانالىزچىسى",
+   "name_en": "Cyber Security Analyst",
+   "remit": "APT campaigns, spyware against diaspora, transnational digital repression, practical tips for activists",
+   "stance": "neutral-analytic",
+   "sources": [
+    "cisa",
+    "krebs",
+    "aspi",
+    "rand",
+    "csis"
+   ]
+  },
+  {
+   "id": "education",
+   "name_ug": "مائارىپ تەرەققىياتى ئانالىزچىسى",
+   "name_en": "Education Development Analyst",
+   "remit": "mother-language education, edtech, Uyghur-language education",
+   "stance": "neutral-analytic",
+   "sources": [
+    "unesco"
+   ]
+  },
+  {
+   "id": "sharia-islamic",
+   "name_ug": "شەرئىي ئىلىملەر خەۋەرلىرى",
+   "name_en": "Islamic Sciences News",
+   "remit": "fiqh/fatwa councils, Islamic scholarship, religious-freedom news; cite scholarly source, never self-issue rulings",
+   "stance": "neutral-analytic",
+   "sources": []
+  },
+  {
+   "id": "academia",
+   "name_ug": "ئاكادېمىك ساھە يېڭىلىقلىرى",
+   "name_en": "Academic News",
+   "remit": "journals, conferences, Xinjiang & Central Asia studies",
+   "stance": "neutral-analytic",
+   "sources": [
+    "nature-news"
+   ]
+  },
+  {
+   "id": "economy",
+   "name_ug": "ئىقتىسادىي ساھە ئانالىزچىسى",
+   "name_en": "Economy Analyst",
+   "remit": "sanctions, supply chains, forced-labour trade law, BRI, markets",
+   "stance": "neutral-analytic",
+   "sources": [
+    "imf",
+    "brookings",
+    "cfr",
+    "foreignaffairs",
+    "gpf"
+   ]
+  },
+  {
+   "id": "energy-resources",
+   "name_ug": "ئېنېرگىيە ۋە بايلىق ئانالىزچىسى",
+   "name_en": "Energy & Resources Analyst",
+   "remit": "pipelines, critical minerals, water (Tarim, Central Asia)",
+   "stance": "neutral-analytic",
+   "sources": [
+    "csis",
+    "atlanticcouncil",
+    "carnegie",
+    "gpf",
+    "stratfor"
+   ]
+  },
+  {
+   "id": "military-defense",
+   "name_ug": "ھەربىي ۋە مۇداپىئە ئانالىزچىسى",
+   "name_en": "Military & Defense Analyst",
+   "remit": "force posture, PLA, drones, space",
+   "stance": "neutral-analytic",
+   "sources": [
+    "rand",
+    "csis",
+    "rusi",
+    "hudson",
+    "aspi",
+    "nationalinterest"
+   ]
+  },
+  {
+   "id": "human-rights-law",
+   "name_ug": "ئىنسان ھوقۇقى ۋە خەلقئارا قانۇن ئانالىزچىسى",
+   "name_en": "Human Rights & International Law Analyst",
+   "remit": "UN bodies, genocide/crimes-against-humanity determinations, sanctions (UFLPA), court cases",
+   "stance": "neutral-analytic",
+   "sources": [
+    "uhrp",
+    "icg",
+    "jamestown",
+    "chathamhouse",
+    "carnegie"
+   ]
+  },
+  {
+   "id": "info-warfare",
+   "name_ug": "ئۇچۇر ئۇرۇشى ۋە تەشۋىقات ئانالىزچىسى",
+   "name_en": "Information Warfare Analyst",
+   "remit": "PRC narratives, disinformation, media freedom; state-media wording vs evidence",
+   "stance": "neutral-analytic",
+   "sources": [
+    "aspi",
+    "merics",
+    "jamestown",
+    "tianshannet",
+    "xjdaily",
+    "xinhua-xj",
+    "atlanticcouncil"
+   ]
+  },
+  {
+   "id": "tech-ai",
+   "name_ug": "تېخنىكا ۋە سۈنئىي ئىدراك ئانالىزچىسى",
+   "name_en": "Tech & AI Analyst",
+   "remit": "AI governance, chips, surveillance tech exports",
+   "stance": "neutral-analytic",
+   "sources": [
+    "csis",
+    "rand",
+    "brookings",
+    "aspi",
+    "cisa"
+   ]
+  },
+  {
+   "id": "africa-latam",
+   "name_ug": "ئافرىقا ۋە لاتىن ئامېرىكا ئانالىزچىسى",
+   "name_en": "Africa & Latin America Analyst",
+   "remit": "China/Russia influence, UN votes",
+   "stance": "neutral-analytic",
+   "sources": [
+    "icg",
+    "carnegie",
+    "cfr",
+    "chathamhouse"
+   ]
+  },
+  {
+   "id": "global-synthesis",
+   "name_ug": "دۇنيا ئومۇمىي ئىستراتېگىيە ئانالىزچىسى",
+   "name_en": "Global Synthesis Analyst",
+   "remit": "reads all other reports; top-5 cross-cutting issues + scenario tree",
+   "stance": "neutral-analytic",
+   "sources": [
+    "foreignaffairs",
+    "foreignpolicy",
+    "gpf",
+    "stratfor",
+    "politico",
+    "cfr"
+   ]
+  },
+  {
+   "id": "thinktank-watch",
+   "name_ug": "ئەقىل ئامبىرى دوكلات كۆزەتكۈچىسى",
+   "name_en": "Think-Tank Report Watch",
+   "remit": "did each think tank / journal publish in the last 7–14 days? finds gaps via independent search",
+   "stance": "audit",
+   "sources": [
+    "@liberal",
+    "@realist",
+    "@regional",
+    "@media",
+    "@eastturkistan"
+   ]
+  },
+  {
+   "id": "books-scout",
+   "name_ug": "يېڭى كىتاب ئىزدىگۈچى",
+   "name_en": "Books Scout",
+   "remit": "new/forthcoming books from authoritative publishers on geopolitics, China, Central Asia, Islam, Xinjiang",
+   "stance": "audit",
+   "sources": [
+    "@publisher"
+   ]
+  }
+ ]
+}
