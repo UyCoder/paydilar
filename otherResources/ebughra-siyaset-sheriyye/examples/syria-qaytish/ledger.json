@@ -1,0 +1,354 @@
+[
+ {
+  "id": "n1",
+  "kind": "number",
+  "text": "ئىككى يىلدا تۆت مىليونغا يېقىن سۈرىيەلىك يۇرتىغا قايتتى",
+  "url": "https://news.un.org/en/story/2026/12/1168961",
+  "snippet": "Nearly four million Syrian refugees and internally displaced people have returned home in the two years since the political transition in the country",
+  "tier": 1,
+  "collected_by": "yazghuchi",
+  "verified_by": "mustequil-tekshurguchi-2"
+ },
+ {
+  "id": "n2",
+  "kind": "number",
+  "text": "2024-يىلى 8-دېكابىردىكى ھاكىمىيەت ئۆزگىرىشىدىن بۇيان مۆلچەر بىلەن 1.86 مىليون مۇساپىر چەت ئەلدىن، 2.11 مىليون كىشى مەملىكەت ئىچىدىن يۇرتىغا قايتقان",
+  "url": "https://news.un.org/en/story/2026/12/1168961",
+  "snippet": "Since the political transition on 8 December 2024, an estimated 1.86 million refugees have returned from abroad and 2.11 million people have returned within the country",
+  "tier": 1,
+  "collected_by": "yazghuchi",
+  "verified_by": "mustequil-tekshurguchi-2"
+ },
+ {
+  "id": "n3",
+  "kind": "number",
+  "text": "5.54 مىليون كىشى تېخىچە مەملىكەت ئىچىدە كۆچكۈن، 3.8 مىليون ئەتراپىدا مۇساپىر قوشنا دۆلەتلەردە",
+  "url": "https://news.un.org/en/story/2026/12/1168961",
+  "snippet": "5.54 million people are still displaced inside Syria and some 3.8 million refugees remain in neighbouring countries",
+  "tier": 1,
+  "collected_by": "yazghuchi",
+  "verified_by": "mustequil-tekshurguchi-2"
+ },
+ {
+  "id": "n4",
+  "kind": "number",
+  "text": "سۈرىيە ۋەزىيىتىگە ئاجراتقان ياردەم مەبلىغى 2024-يىلدىكى 789 مىليون دوللاردىن 2026-يىلى 420 مىليون دوللارغا چۈشتى",
+  "url": "https://news.un.org/en/story/2026/12/1168961",
+  "snippet": "Syria Situation Response has dropped by nearly half, from $789 million in 2024 to $420 million in 2026",
+  "tier": 1,
+  "collected_by": "yazghuchi",
+  "verified_by": "mustequil-tekshurguchi-2"
+ },
+ {
+  "id": "k1",
+  "kind": "calc",
+  "text": "يەنى 47 پىرسەنت كېمەيدى",
+  "method": "(789-420)/789 = 46.8%",
+  "inputs": [
+   "n4"
+  ],
+  "collected_by": "yazghuchi",
+  "verified_by": "mustequil-tekshurguchi-2"
+ },
+ {
+  "id": "n5",
+  "kind": "number",
+  "text": "مۈلۈك ئىگىلىرىنىڭ پەقەت بەشتىن ئىككىسى ئەتراپىدا بارلىق مۈلكىنىڭ ھۆججىتى بارلىقىنى ئېيتقان",
+  "url": "https://dataviz.unhcr.org/product-gallery/2025/12/coming-home/",
+  "snippet": "among these owners only around two in five say they have documents for all of their property",
+  "tier": 1,
+  "collected_by": "yazghuchi",
+  "verified_by": "mustequil-tekshurguchi-2"
+ },
+ {
+  "id": "n6",
+  "kind": "number",
+  "text": "سۈرىيەدە ئۆيى ياكى يېرى بار مۇساپىر ئائىلىلەرنىڭ يېرىمىدىن كۆپى قولىدا بىرمۇ مۈلۈك ھۆججىتى يوقلۇقىنى ئېيتقان",
+  "url": "https://dataviz.unhcr.org/product-gallery/2025/12/coming-home/",
+  "snippet": "among these owners only around two in five say they have documents for all of their property, and more than half report having no documents at all",
+  "tier": 1,
+  "collected_by": "yazghuchi",
+  "verified_by": "mustequil-tekshurguchi-2"
+ },
+ {
+  "id": "n7",
+  "kind": "number",
+  "text": "ئۆيلەرنىڭ ئوندىن توققۇزىدىن كۆپى بۇزۇلغان ياكى ۋەيران بولغان دەپ مەلۇم قىلىنغان",
+  "url": "https://dataviz.unhcr.org/product-gallery/2025/12/coming-home/",
+  "snippet": "Over nine in ten houses are reported as damaged or destroyed",
+  "tier": 1,
+  "collected_by": "yazghuchi",
+  "verified_by": "mustequil-tekshurguchi-2"
+ },
+ {
+  "id": "n8",
+  "kind": "number",
+  "text": "توقۇنۇش يىللىرىدا 13 مىليوندىن ئارتۇق كىشى ئۆيىدىن ئايرىلغان",
+  "url": "https://news.un.org/en/story/2026/12/1168961",
+  "snippet": "More than 13 million Syrians were forced from their homes during the nearly 14-year conflict",
+  "tier": 1,
+  "collected_by": "yazghuchi",
+  "verified_by": "mustequil-tekshurguchi-2"
+ },
+ {
+  "id": "n9",
+  "kind": "fact",
+  "text": "ب د ت خەۋەر تورىنىڭ 2026-يىلى 8-دېكابىردىكى خەۋىرىدە نەقىل قىلىنغان ب د ت سانلىق مەلۇماتىچە",
+  "url": "https://news.un.org/en/story/2026/12/1168961",
+  "snippet": "2.11 million people have returned within the country, according to UN data",
+  "tier": 1,
+  "collected_by": "yazghuchi",
+  "verified_by": "mustequil-tekshurguchi-2"
+ },
+ {
+  "id": "n10",
+  "kind": "fact",
+  "text": "UNHCR نىڭ 2025-يىلى دېكابىردىكى دوكلاتى",
+  "url": "https://dataviz.unhcr.org/product-gallery/2025/12/coming-home/",
+  "snippet": "Dec 11, 2025",
+  "tier": 1,
+  "collected_by": "yazghuchi",
+  "verified_by": "mustequil-tekshurguchi-2"
+ },
+ {
+  "id": "o1",
+  "kind": "fact",
+  "text": "ب د ت كىشىلىك ھوقۇق ئىشخانىسى 2022-يىلى 31-ئاۋغۇستتىكى دوكلاتىدا ئۇيغۇر ۋە باشقا مۇسۇلمانلارغا قارىتا «ئېغىر كىشىلىك ھوقۇق دەپسەندىچىلىكى» سادىر قىلىنغان دەپ يەكۈنلىگەن",
+  "url": "https://news.un.org/en/story/2022/08/1125932",
+  "snippet": "has concluded that “serious human rights violations” against the Uyghur and “other predominantly Muslim communities” have been committed",
+  "tier": 1,
+  "collected_by": "yazghuchi",
+  "verified_by": "mustequil-tekshurguchi-2"
+ },
+ {
+  "id": "o2",
+  "kind": "fact",
+  "text": "خالىغانچە تۇتۇپ تۇرۇشنىڭ كۆلىمى ئىنسانىيەتكە قارشى جىنايەت تەشكىل قىلىشى مۇمكىنلىكىنى ئېيتقان",
+  "url": "https://news.un.org/en/story/2022/08/1125932",
+  "snippet": "may constitute international crimes, in particular crimes against humanity",
+  "tier": 1,
+  "collected_by": "yazghuchi",
+  "verified_by": "mustequil-tekshurguchi-2"
+ },
+ {
+  "id": "q1",
+  "kind": "quran",
+  "text": "إِنَّ اللَّهَ يَأْمُرُكُمْ أَن تُؤَدُّوا الْأَمَانَاتِ إِلَىٰ أَهْلِهَا وَإِذَا حَكَمْتُم بَيْنَ النَّاسِ أَن تَحْكُمُوا بِالْعَدْلِ",
+  "ref": "4:58",
+  "cite": "نىسا سۈرىسى، 4:58",
+  "collected_by": "yazghuchi",
+  "verified_by": "mustequil-tekshurguchi-2"
+ },
+ {
+  "id": "h1",
+  "kind": "hadith",
+  "text": "فَالإِمَامُ الَّذِي عَلَى النَّاسِ رَاعٍ وَهْوَ مَسْئُولٌ عَنْ رَعِيَّتِهِ",
+  "book": "bukhari",
+  "number": "7138",
+  "grade": "سەھىھ توپلام",
+  "cite": "سەھىھۇلبۇخارىي، 7138",
+  "collected_by": "yazghuchi",
+  "verified_by": "mustequil-tekshurguchi-2"
+ },
+ {
+  "id": "s1",
+  "kind": "scholar",
+  "text": "القسم الثاني من الأمانات: الأموال",
+  "book": "siyase-sheriyye",
+  "cite": "ئىبنى تەيمىييە، «السياسة الشرعية»",
+  "collected_by": "yazghuchi",
+  "verified_by": "mustequil-tekshurguchi-2"
+ },
+ {
+  "id": "s2",
+  "kind": "scholar",
+  "text": "وَإِمَّا بِتَظَاهُرِ الْأَخْبَارِ الَّذِي يَنْفِي عَنْهَا التَّوَاطُؤَ، وَلَا يَخْتَلِجُ فِيهَا الشُّكُوكُ",
+  "book": "ehkam-mawerdi",
+  "cite": "ماۋەردىي، «الأحكام السلطانية»، 7-باب (مەزالىم)",
+  "collected_by": "yazghuchi",
+  "verified_by": "mustequil-tekshurguchi-2"
+ },
+ {
+  "id": "s3",
+  "kind": "scholar",
+  "text": "ولا مال إلا بجباية ولا جباية إلا بعمارة، ولا عمارة إلا بعدل",
+  "book": "siraj-muluk",
+  "cite": "تۇرتۇشىي، «سراج الملوك»، 11-باب",
+  "collected_by": "yazghuchi",
+  "verified_by": "mustequil-tekshurguchi-2"
+ },
+ {
+  "id": "b1",
+  "kind": "qb",
+  "text": "ئەل ئارتار تۆرۈ بىرلە ئەتلۈر ئاژۇن\nئەل ئەكسۈر بۇ كۈچ بىرلە بۇزلۇر ئاژۇن\nئەل ئارتار قانۇن بىرلە، تۈزىلۇر جاھان،\nزۇلۇم بىرلە كېمىپ ئەل، بۇزۇلۇر جاھان.",
+  "book": "qb-xezine",
+  "couplet": "2034",
+  "page": "337",
+  "cite": "2034-بېيىت؛ ئابدۇشۈكۈر مۇھەممەتئىمىن، «قۇتادغۇ بىلىك» خەزىنىسى، 337-بەت",
+  "collected_by": "yazghuchi",
+  "verified_by": "mustequil-tekshurguchi-2"
+ },
+ {
+  "id": "a1",
+  "kind": "analysis",
+  "text": "قايتىش ئۆي بىلەن ئەمەس، ھەق بىلەن تاماملىنىدۇ",
+  "basis": [
+   "q1",
+   "n6",
+   "s2"
+  ],
+  "confidence": "yuqiri",
+  "collected_by": "yazghuchi",
+  "verified_by": "mustequil-tekshurguchi-2"
+ },
+ {
+  "id": "a2",
+  "kind": "analysis",
+  "text": "ئىگىسىنىڭ قولىدا ھۆججەت يوقلۇقى دەۋانى رەت قىلىشقا يېتەرلىك سەۋەب ئەمەس",
+  "basis": [
+   "s2",
+   "s4",
+   "s5",
+   "n6"
+  ],
+  "confidence": "ottura",
+  "collected_by": "yazghuchi",
+  "verified_by": "mustequil-tekshurguchi-2"
+ },
+ {
+  "id": "a3",
+  "kind": "analysis",
+  "text": "مۈلۈك دەۋالىرى رويخەتكە ئېلىنماي قۇرۇلۇش قىلىنسا، يېڭى ماجىرالارنىڭ تۇغۇلۇش خەۋپى بار",
+  "basis": [
+   "n11",
+   "n6",
+   "n7"
+  ],
+  "confidence": "ottura",
+  "collected_by": "yazghuchi",
+  "verified_by": "mustequil-tekshurguchi-2"
+ },
+ {
+  "id": "a4",
+  "kind": "analysis",
+  "text": "ئۇمۇ بولمىسا، بىر-بىرىنى تەستىقلايدىغان گۇۋاھلىق كېرەك",
+  "basis": [
+   "s2",
+   "s4"
+  ],
+  "confidence": "ottura",
+  "collected_by": "yazghuchi",
+  "verified_by": "mustequil-tekshurguchi-2"
+ },
+ {
+  "id": "n11",
+  "kind": "fact",
+  "text": "ھەل بولمىغان ئۆي-مۈلۈك ماجىرالىرى قايتقان ئائىلىلەر ئەڭ كۆپ تىلغا ئالىدىغان قىيىنچىلىقلار قاتارىدا سانالغان",
+  "url": "https://dataviz.unhcr.org/product-gallery/2025/12/coming-home/",
+  "snippet": "unresolved housing or property disputes and psychosocial distress are among the most common challenges families bring forward upon return",
+  "tier": 1,
+  "collected_by": "yazghuchi",
+  "verified_by": "mustequil-tekshurguchi-2"
+ },
+ {
+  "id": "c1",
+  "kind": "fact",
+  "text": "ئەدلىيە مىنىستىرلىقى 2025-يىلى ئۆكتەبىردە مۈلۈك تارتىۋېلىش ۋە ئىگىدارچىلىقنى ئويناش دەۋالىرىنى مەخسۇس بەلگىلەنگەن ھەق-تەلەپ سوتلىرىغا تاپشۇرغان",
+  "url": "https://sana.sy/en/syria/2341542/",
+  "second_url": "https://en.majalla.com/node/327989",
+  "snippet": "The Justice Ministry in October 2025 assigned designated civil courts of first instance and civil appeals courts to handle disputes involving the seizure of property or manipulation of ownership",
+  "tier": 3,
+  "collected_by": "yazghuchi",
+  "verified_by": "mustequil-tekshurguchi-2"
+ },
+ {
+  "id": "c2",
+  "kind": "fact",
+  "text": "SANA, [سۈرىيەدە تارتىۋېلىنغان مۈلۈك دەۋالىرى ھەققىدىكى خەۋەر](https://sana.sy/en/syria/2341542/), 2026-يىلى 9-سېنتەبىر",
+  "url": "https://sana.sy/en/syria/2341542/",
+  "second_url": "https://en.majalla.com/node/327989",
+  "snippet": "Damascus, Sept. 9 (SANA) Syrians seeking to reclaim homes and land seized during years of conflict",
+  "tier": 3,
+  "collected_by": "yazghuchi",
+  "verified_by": "mustequil-tekshurguchi-2"
+ },
+ {
+  "id": "o3",
+  "kind": "fact",
+  "text": "خىتاي ھۆكۈمىتى جاۋابىدا سىياسىتىنىڭ «كەمسىتىشكە ئاساسلانغان» دېگەن ئەيىبلەشنى ئاساسسىز دەپ رەت قىلغان",
+  "url": "https://news.un.org/en/story/2022/08/1125932",
+  "snippet": "the accusation that its policy is ‘based on discrimination’ is groundless",
+  "tier": 1,
+  "collected_by": "yazghuchi",
+  "verified_by": "mustequil-tekshurguchi-2"
+ },
+ {
+  "id": "s4",
+  "kind": "scholar",
+  "text": "وَلَمْ يَحْتَجْ إلَى بَيِّنَةٍ تَشْهَدُ بِهِ، وَكَانَ مَا وَجَدَهُ فِي الدِّيوَانِ كَافِيًا",
+  "book": "ehkam-mawerdi",
+  "cite": "ماۋەردىي، «الأحكام السلطانية»، 7-باب (مەزالىم)",
+  "collected_by": "yazghuchi",
+  "verified_by": "mustequil-tekshurguchi-2"
+ },
+ {
+  "id": "s5",
+  "kind": "scholar",
+  "text": "أَنَّهُ لَا يَجُوزُ لِلنَّاظِرِ مِنْهُمْ أَنْ يَحْكُمَ بِمُجَرَّدِ الْخَطِّ حَتَّى يَعْتَرِفَ بِصِحَّةِ مَا فِيهِ",
+  "book": "ehkam-mawerdi",
+  "cite": "ماۋەردىي، «الأحكام السلطانية»، 7-باب (مەزالىم)",
+  "collected_by": "yazghuchi",
+  "verified_by": "mustequil-tekshurguchi-2"
+ },
+ {
+  "id": "s6",
+  "kind": "scholar",
+  "text": "أنواع أداء الأمانات",
+  "book": "siyase-sheriyye",
+  "cite": "ئىبنى تەيمىييە، «السياسة الشرعية»",
+  "collected_by": "yazghuchi",
+  "verified_by": "mustequil-tekshurguchi-2"
+ },
+ {
+  "id": "c3",
+  "kind": "fact",
+  "text": "16-نومۇرلۇق پەرمان مالىيە مىنىستىرلىقى 2012-يىلدىن 2024-يىلغىچە چىقارغان ئېھتىياتىي مۈلۈك توختىتىش قارارلىرىنى بىكار قىلدى",
+  "url": "https://en.majalla.com/node/327989",
+  "second_url": "https://www.aljazeera.net/ebusiness/2025/5/12/syria-cancels-pre-trial-detention-orders-issued-under-security-directives",
+  "snippet": "annulling all precautionary property seizure orders issued by the Ministry of Finance between 2012 and 2024",
+  "tier": 3,
+  "collected_by": "yazghuchi",
+  "verified_by": "mustequil-tekshurguchi-2"
+ },
+ {
+  "id": "c4",
+  "kind": "view",
+  "text": "ئورگانلارنىڭ ماسلىشىشى ئاجىز، كۆچكۈنلەرنىڭ ھەققىنى ئېلىشى يەنىلا تەس، دەپ تەنقىد قىلىدۇ",
+  "url": "https://en.majalla.com/node/327989",
+  "snippet": "Institutional coordination is weak, legal contradictions persist, and access to remedies remains especially difficult for displaced Syrians",
+  "tier": 3,
+  "collected_by": "yazghuchi",
+  "verified_by": "mustequil-tekshurguchi-2",
+  "who": "Al Majalla"
+ },
+ {
+  "id": "s7",
+  "kind": "scholar",
+  "text": "وَالسَّرِقَةِ وَالْخِيَانَةِ وَنَحْوِ ذَلِكَ مِنْ الْمَظَالِمِ",
+  "book": "siyase-sheriyye",
+  "cite": "ئىبنى تەيمىييە، «السياسة الشرعية»",
+  "collected_by": "yazghuchi",
+  "verified_by": "mustequil-tekshurguchi-2"
+ },
+ {
+  "id": "c5",
+  "kind": "fact",
+  "text": "[سۈرىيە پەرمانى ھەققىدىكى خەۋەر](https://www.aljazeera.net/ebusiness/2025/5/12/syria-cancels-pre-trial-detention-orders-issued-under-security-directives), 2025-يىلى 12-ماي",
+  "url": "https://www.aljazeera.net/ebusiness/2025/5/12/syria-cancels-pre-trial-detention-orders-issued-under-security-directives",
+  "second_url": "https://en.majalla.com/node/327989",
+  "snippet": "يتضمن المرسوم، الذي حمل رقم 16 لعام 2025، إلغاء قرارات الحجز الصادرة عن وزارة المالية",
+  "tier": 3,
+  "collected_by": "yazghuchi",
+  "verified_by": "mustequil-tekshurguchi-2"
+ }
+]

@@ -1,0 +1,10 @@
+[
+ {"id": "q1", "kind": "quran", "text": "", "ref": "4:58", "cite": "نىسا سۈرىسى، 4:58", "collected_by": "C3", "verified_by": ""},
+ {"id": "h1", "kind": "hadith", "text": "", "book": "muslim", "number": "1825", "grade": "سەھىھ توپلام", "cite": "سەھىھ مۇسلىم، 1825", "collected_by": "C3", "verified_by": ""},
+ {"id": "s1", "kind": "scholar", "text": "", "book": "siraj-muluk", "cite": "تۇرتۇشىي، «سراج الملوك»، 11-باب", "collected_by": "C4", "verified_by": ""},
+ {"id": "b1", "kind": "qb", "text": "", "book": "qb-xezine", "couplet": "2032", "page": "332", "cite": "«قۇتادغۇ بىلىك»، 2032-بېيىت؛ ئابدۇشۈكۈر مۇھەممەتئىمىن، «قۇتادغۇ بىلىك» خەزىنىسى، 332-بەت", "collected_by": "C5", "verified_by": ""},
+ {"id": "n1", "kind": "number", "text": "", "url": "", "snippet": "", "tier": 1, "contested": false, "collected_by": "C1", "verified_by": ""},
+ {"id": "v1", "kind": "view", "text": "", "who": "", "url": "", "snippet": "", "collected_by": "C1", "verified_by": ""},
+ {"id": "k1", "kind": "calc", "text": "", "method": "n1 / n2", "inputs": ["n1"], "collected_by": "yazghuchi", "verified_by": ""},
+ {"id": "a1", "kind": "analysis", "text": "", "basis": ["n1", "s1"], "confidence": "ottura", "collected_by": "yazghuchi", "verified_by": ""}
+]

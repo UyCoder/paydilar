@@ -1,0 +1,587 @@
+[
+ {
+  "id": "a1",
+  "kind": "analysis",
+  "text": "ئىككى سۈرەتنىڭ ھەر ئىككىسى ھەرىكەت توختىغان پەيتتە تارتىلغان",
+  "basis": [
+   "1b",
+   "B02",
+   "B15"
+  ],
+  "confidence": "yuqiri",
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "3c",
+  "text": "1864-يىلى پاپا پىئۇس IX «پاپا تەرەققىيات، لىبېرالىزم ۋە زامانىۋى مەدەنىيەت بىلەن كېلىشەلەيدۇ ۋە كېلىشىشى كېرەك» دېگەن جۈملىنى خاتا قاراشلار تىزىملىكىگە كىرگۈزدى",
+  "kind": "number",
+  "url": "https://www.papalencyclicals.net/pius09/p9syll.htm",
+  "snippet": "The Roman Pontiff can, and ought to, reconcile himself, and come to terms with progress, liberalism and modern civilization.",
+  "tier": 2,
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "3g",
+  "text": "1974-يىلدىن 1989-يىلغىچە دېموكراتىيەگە ئۆتكەن دۆلەتلەرنىڭ تەخمىنەن تۆتتىن ئۈچىنىڭ كاتولىك كۆپ سانلىق دۆلەت ئىكەنلىكىنى",
+  "kind": "number",
+  "url": "https://www.ned.org/docs/Samuel-P-Huntington-Democracy-Third-Wave.pdf",
+  "snippet": "Roughly threequarters of the countries that transited to democracy between 1974 and 1989 were predominantly Catholic",
+  "tier": 1,
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "A01",
+  "text": "«ئىسلام دۆلىتى» زامانىۋى دۆلەتنىڭ ھەرقانداق ئۆلچەملىك ئېنىقلىمىسى بويىچە ئىمكانسىز ۋە ئۆز-ئۆزىگە زىت",
+  "kind": "view",
+  "url": "https://www.jadaliyya.com/Details/29533",
+  "snippet": "The argument of this book is fairly simple: The ‘Islamic state,’ judged by any standard definition of what the modern state represents, is both an impossibility and a contradiction in terms.",
+  "who": "ۋائىل ھەللاق",
+  "tier": 2,
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "ot1",
+  "text": "«نېمە ئۈچۈن ئىسلام دۆلىتى قۇرغىلى بولمايدۇ؟»",
+  "kind": "fact",
+  "url": "https://www.otukenpolicycenter.com/uy/2026/12/26/imkansiz_dolet_neme_uchun_islam_doliti_qurghili_bolmaydu",
+  "snippet": "نېمە ئۈچۈن ئىسلام دۆلىتى قۇرغىلى بولمايدۇ؟",
+  "tier": 1,
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "A18",
+  "text": "دەلىللىرىدىن «ئىسلامىي باشقۇرۇش مەھكۇم» دېگەن مەنا چىقىرىلماسلىقى كېرەكلىكىنى",
+  "kind": "view",
+  "url": "https://mail.ajis.org/index.php/ajiss/article/download/1109/442/1598",
+  "snippet": "should be construed to mean that Islamic governance is doomed",
+  "who": "ۋائىل ھەللاق",
+  "tier": 2,
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "1a",
+  "text": "ئاساسىي ھەقلەر قانۇن چىقىرىش، ئىجرا ۋە ئەدلىيە ھوقۇقىنى باغلايدۇ",
+  "kind": "fact",
+  "url": "https://www.gesetze-im-internet.de/englisch_gg/englisch_gg.html",
+  "snippet": "The following basic rights shall bind the legislature, the executive and the judiciary as directly applicable law.",
+  "tier": 1,
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "1c",
+  "text": "دۆلەت قانۇنى مەجبۇرىي شەرتنامىگە زىت كەلسە ئىجرا قىلىنمايدۇ",
+  "kind": "fact",
+  "url": "https://www.constituteproject.org/constitution/Netherlands_2008",
+  "snippet": "Statutory regulations in force within the Kingdom shall not be applicable if such application is in conflict with provisions of treaties that are binding on all persons",
+  "tier": 1,
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "2d",
+  "text": "لۇتېر چېركاۋى مىللىي چېركاۋ، دۆلەت ئۇنى يۆلەيدۇ",
+  "kind": "fact",
+  "url": "https://www.constituteproject.org/constitution/Norway_2016",
+  "snippet": "an Evangelical-Lutheran church, shall remain the Norwegian National Church and will as such be supported by the State",
+  "tier": 1,
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "2f",
+  "text": "كاتولىك دىنى دۆلەتنىڭ دىنى، باشقا ئېتىقادلار توسۇلمايدۇ",
+  "kind": "fact",
+  "url": "https://www.constituteproject.org/constitution/Costa_Rica_2020",
+  "snippet": "Religion is that of the State, which contributes to its maintenance, without preventing the free exercise in the Republic of other beliefs",
+  "tier": 1,
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "7i",
+  "text": "شەرىئەت پرىنسىپلىرى قانۇن چىقىرىشنىڭ ئاساسلىق مەنبەسى",
+  "kind": "fact",
+  "url": "https://www.constituteproject.org/constitution/Egypt_2019",
+  "snippet": "The principles of Islamic Sharia are the principle source of legislation.",
+  "tier": 1,
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "1b",
+  "text": "ئاساسىي قانۇننىڭ بىر قىسىم پرىنسىپلىرىنى ئۆزگەرتىشنى مەنئى قىلغان",
+  "kind": "fact",
+  "url": "https://www.gesetze-im-internet.de/englisch_gg/englisch_gg.html",
+  "snippet": "or the principles laid down in Articles 1 and 20 shall be inadmissible.",
+  "tier": 1,
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "B23",
+  "text": "پۇقرالار دۆلەتنى ئۆزلىرىنىڭ ئاللاھقا ۋە پەيغەمبىرىگە بويسۇنۇش ھەققىدىكى ئورتاق ئىرادىسىنىڭ ۋەكىلى دەپ تەسەۋۋۇر قىلالماسمۇ؟",
+  "kind": "view",
+  "url": "https://coherenceoftheincoherence.substack.com/p/the-possibility-of-hallaqs-impossible-state",
+  "snippet": "Is it not possible for the citizenry to imagine that the state represents their collective will to submit to Allah and His Messenger?",
+  "who": "ئېدۋارد موئاد",
+  "tier": 2,
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "A09",
+  "text": "قانۇننىڭ دىنىي ئاساسى بولسىمۇ، ئىلاھىي ئىرادىنى تەستىقلايدىغىنى دۆلەت، ئەكسىچە ئەمەس",
+  "kind": "view",
+  "url": "https://mail.ajis.org/index.php/ajiss/article/download/1109/442/1598",
+  "snippet": "it is the state that ratifies divine will, not the other way round.",
+  "who": "ۋائىل ھەللاق",
+  "tier": 2,
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "eg4",
+  "text": "مىسىر ئاساسىي قانۇنىنىڭ 4-ماددىسىمۇ ئىگىلىك ھوقۇقنى يالغۇز خەلققە بېرىدۇ",
+  "kind": "number",
+  "url": "https://www.constituteproject.org/constitution/Egypt_2019",
+  "snippet": "Sovereignty belongs to the people alone",
+  "tier": 1,
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "7j",
+  "text": "قانۇنلارنى شەرىئەتنىڭ مۇتلەق قەتئىي ھۆكۈملىرىگە خىلاپ ئەمەسلىكى بويىچە تەكشۈرگەن",
+  "kind": "fact",
+  "url": "https://www.redalyc.org/journal/5340/534057803004/movil",
+  "snippet": "any transgression of these Islamic rulings that are absolutely certain",
+  "tier": 1,
+  "second_url": "https://carnegieendowment.org/posts/2012/12/islam-in-egypts-new-constitution",
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "7m",
+  "text": "تۇنىسنىڭ 2022-يىلدىكى ئاساسىي قانۇنى دۆلەتنى ئىسلامنىڭ مەقسەتلىرىنى ئەمەلگە ئاشۇرۇشقا بۇيرۇيدۇ",
+  "kind": "number",
+  "url": "https://www.constituteproject.org/constitution/Tunisia_2022",
+  "snippet": "the state alone must work, in a democratic order, to achieve the objectives of true Islam in preserving self, honor, money, religion, and freedom",
+  "tier": 1,
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "7n",
+  "text": "باش مىنىستىر ۋە كابىنېتنى تەيىنلەش ۋە بوشىتىش ھوقۇقىنى پرېزىدېنتنىڭ قولىغا بەرگەن",
+  "kind": "fact",
+  "url": "https://freedomhouse.org/country/tunisia/freedom-world/2025",
+  "snippet": "Under a new constitution adopted in 2022, the prime minister and cabinet are appointed and dismissed by the president.",
+  "tier": 2,
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "A27",
+  "text": "دۆلەت ئاپپاراتى شەرىئەتنىڭ باشقۇرۇش ئۆلچەملىرىنى ئۆزىگە بويسۇندۇرۇپ، بۇرمىلىغان",
+  "kind": "view",
+  "url": "https://www.jadaliyya.com/Details/29533",
+  "snippet": "the state apparatus has subordinated and disfigured Shari‘a’s norms of governance",
+  "who": "ۋائىل ھەللاق",
+  "tier": 2,
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "7a",
+  "text": "2018-يىلدىكى تېكىستى ئىسلام ئەھكاملىرىغا زىت قانۇن چىقىرىشنى مەنئى قىلىدۇ",
+  "kind": "number",
+  "url": "https://www.constituteproject.org/constitution/Pakistan_2018",
+  "snippet": "no law shall be enacted which is repugnant to such Injunctions",
+  "tier": 1,
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "pk3",
+  "text": "شەرىئەت سوتىنىڭ سوتچىلىرى ئەڭ ئۇزۇن بولغاندا ئۈچ يىللىق مۇددەت بىلەن تەيىنلىنىدۇ، ئۇنى ئۇزارتىش پرېزىدېنتنىڭ قولىدا",
+  "kind": "fact",
+  "url": "https://www.constituteproject.org/constitution/Pakistan_2018",
+  "snippet": "shall hold office for a period not exceeding three years, but may be appointed for such further term or terms as the President may determine",
+  "tier": 1,
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "B15",
+  "text": "دۇنيادىكى نۇرغۇن غەيرىي ئىسلامىي دۆلەتلەرگىمۇ چۈشمەيدۇ",
+  "kind": "view",
+  "url": "https://doi.org/10.1093/oso/9780197661789.003.0005",
+  "snippet": "Hallaq’s definition of the state, with which he argues that Islam-cum-sharī‘ah is incompatible, could not be successfully applied to any number of non-Islamic states across the globe",
+  "who": "شەرمەن جاكسون",
+  "tier": 2,
+  "note": "قىسقىچە مەزمۇن OpenAlex ئارقىلىق كۆرۈلدى: https://api.openalex.org/works?search=hallaq%20impossible%20state&per-page=50&select=title,publication_year,doi,open_access,authorships,abstract_inverted_index",
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "a2",
+  "kind": "analysis",
+  "text": "ھاكىمىيەتنىڭ قارارى مۇقەددەس ئەمەس، ئىنسانىي قارار دەپ ئاتالسا، ئۇنى تەنقىد قىلىش دىنغا قارشى چىقىش بولمايدۇ",
+  "basis": [
+   "h2"
+  ],
+  "confidence": "ottura",
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "med3",
+  "text": "ۋەسىقە مۇسۇلمانلارنىڭ ھەدىس ئۆلچىمىگە توشمايدۇ، لېكىن ھەقىقىي دەپ كەڭ قوبۇل قىلىنغان",
+  "kind": "fact",
+  "url": "https://en.wikipedia.org/wiki/Constitution_of_Medina",
+  "snippet": "it is widely accepted as authentic",
+  "tier": 2,
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "L07d",
+  "text": "ھۆكۈمراننىڭ قانۇن تۈزۈشىگە يول قويۇلمايتتى، بۇ رول فەقىھلەرنىڭ ئىدى",
+  "kind": "view",
+  "url": "https://nohoudh-center.com/dialogs/%D8%B3%D8%AC%D8%A7%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AD%D9%8A%D9%84%D8%A9-%D8%B1%D8%AF%D9%88%D8%AF-%D9%88%D8%AA%D8%B9%D9%82%D9%8A%D8%A8%D8%A7%D8%AA-%D8%AD%D9%88%D8%A7%D8%B1-%D9%85%D8%B9-%D9%88%D8%A7%D8%A6%D9%84-%D8%AD%D9%84%D8%A7%D9%82",
+  "snippet": "وبيَّنتُ  لماذا لا يُسمَحُ للحاكم بأن يُشرِّع أو يَسُن القانون، بل كان هذا الدور منوطًا بالفقهاء",
+  "who": "ۋائىل ھەللاق",
+  "tier": 2,
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "B02",
+  "text": "دۆلەتنىڭ سىياسىتى شەرىئەتنىڭ ئايرىلماس، يوللۇق ۋە بارغانسېرى مەركىزىي قىسمى بولغان",
+  "kind": "view",
+  "url": "https://knowledge.uchicago.edu/records/545s5-dbj90/files/MSR_XVI_2012_Rapoport_pp71-102.pdf?download=1",
+  "snippet": "shows that the siyāsah of the state was not only an integral and legitimate element of the shariʿah, but also an increasingly central one",
+  "who": "يوسسېف راپوپورت",
+  "tier": 2,
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "B06",
+  "text": "كېيىنكى ھەنەفىي فىقھى سۇلتاننىڭ قانۇن چىقىرىش رولىنى تەستىقلىغان",
+  "kind": "view",
+  "url": "https://doi.org/10.1093/oso/9780190092924.003.0003",
+  "snippet": "At this point, late Ḥanafī jurisprudence went beyond the established jurisdiction of siyāsa to sanction a legislative role for the sultan.",
+  "who": "سامىي ئەييۇب",
+  "tier": 2,
+  "note": "قىسقىچە مەزمۇن OpenAlex ئارقىلىق كۆرۈلدى: https://api.openalex.org/works?search=%22Sultan%20Says%22%20Hanafi&per-page=5&select=title,publication_year,doi,open_access,abstract_inverted_index",
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "B19",
+  "text": "ئوقۇرمەن گاڭگىراپ قالىدۇ: ھەللاق فەقىھلەرنىڭ نەزەرىيەسىنى تەسۋىرلەۋاتامدۇ ياكى تارىخنىمۇ؟",
+  "kind": "view",
+  "url": "https://coherenceoftheincoherence.substack.com/p/the-possibility-of-hallaqs-impossible-state",
+  "snippet": "leaving the reader wondering whether Hallaq is describing a juristic normative version of this “governance” or a historical account of it",
+  "who": "لاما ئەبۇ ئۆدە (موئاد نەقلى)",
+  "tier": 2,
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "mo2",
+  "text": "موئاد بۇ ئوقۇشقا قوشۇلمايدۇ",
+  "kind": "view",
+  "url": "https://coherenceoftheincoherence.substack.com/p/the-possibility-of-hallaqs-impossible-state",
+  "snippet": "the truth is precisely the opposite",
+  "who": "ئېدۋارد موئاد",
+  "tier": 2,
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "L07a",
+  "text": "ئىسلام دەۋرىدە ھايات غايىۋى ئىدى دەپ ھېچقاچان دەۋا قىلمىدىم",
+  "kind": "view",
+  "url": "https://nohoudh-center.com/dialogs/%D8%B3%D8%AC%D8%A7%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AD%D9%8A%D9%84%D8%A9-%D8%B1%D8%AF%D9%88%D8%AF-%D9%88%D8%AA%D8%B9%D9%82%D9%8A%D8%A8%D8%A7%D8%AA-%D8%AD%D9%88%D8%A7%D8%B1-%D9%85%D8%B9-%D9%88%D8%A7%D8%A6%D9%84-%D8%AD%D9%84%D8%A7%D9%82",
+  "snippet": "فأنا لم أدّعِ قط أن الحياة كانت مثالية في ظل الإسلام، بل لا توجد حياة مثالية في أي مكان على هذه الأرض",
+  "who": "ۋائىل ھەللاق",
+  "tier": 2,
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "A21",
+  "text": "مۇسۇلمان دۇنياسىنىڭ زامانىۋى تەجرىبىسىنى ئىجابىي ساۋاق ئالغىلى بولمايدىغان مەغلۇبىيەت دەپ رەت قىلىدۇ",
+  "kind": "view",
+  "url": "https://www.jadaliyya.com/Details/29533",
+  "snippet": "We are therefore compelled to dismiss the modern experiment in the Muslim world as a massive political and legal failure from which no lessons can be positively learned as to how Muslims may govern themselves properly.",
+  "who": "ۋائىل ھەللاق",
+  "tier": 2,
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "fp1",
+  "text": "ئۇ دۆلەتنىڭ سۈپەتلىرى ئۆزگەرسە، تېزىسىنىڭمۇ قايتا باھالىنىدىغانلىقىنى",
+  "kind": "view",
+  "url": "https://coherenceoftheincoherence.substack.com/p/the-possibility-of-hallaqs-impossible-state",
+  "snippet": "a reevaluation of",
+  "who": "ۋائىل ھەللاق (موئاد نەقلى)",
+  "tier": 2,
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "4b",
+  "text": "1972-يىلدىن 2000-يىلغىچە بولغان سانلىقتا، ئەرەب بولمىغان 31 مۇسۇلمان كۆپ سانلىق دۆلەتنىڭ 12 سى كەم دېگەندە ئۇدا ئۈچ يىل بىر قەدەر يۇقىرى سىياسىي ھەقلەرنى ساقلىغانلىقىنى",
+  "kind": "number",
+  "url": "https://www.wilsonquarterly.com/quarterly/_/arab-democracy-deficit/",
+  "snippet": "Twelve of the non-Arab countries with Muslim majorities sustained “relatively high levels of political rights for at least three consecutive years,” the authors found.",
+  "tier": 2,
+  "second_url": "https://www.journalofdemocracy.org/articles/an-arab-more-than-muslim-democracy-gap",
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "4c",
+  "text": "16 ئەرەب دۆلىتىدىن پەقەت لىۋان، ئۇمۇ 1975-يىلدىكى ئىچكى ئۇرۇشتىن بۇرۇن، بۇ سىناقتىن ئۆتكەن",
+  "kind": "number",
+  "url": "https://www.wilsonquarterly.com/quarterly/_/arab-democracy-deficit/",
+  "snippet": "Of the Arab nations, in contrast, only Lebanon passed the three-year test (in the period before the 1975–90 civil war), and it failed to reach the five-year mark.",
+  "tier": 2,
+  "second_url": "https://www.v-dem.net/documents/75/V-Dem_Institute_Democracy_Report_2026_lowres.pdf",
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "4d",
+  "text": "ستېۋېن فىش 2002-يىلى مۇسۇلمان دۆلەتلەر دېموكراتىيەدە ئۆز شارائىتىدىن كۈتۈلگەندىن تۆۋەن نەتىجە كۆرسىتىدۇ",
+  "kind": "number",
+  "url": "https://api.crossref.org/works/10.1353/wp.2003.0004",
+  "snippet": "The evidence strongly suggests that Muslim countries are in fact democratic underachievers.",
+  "tier": 1,
+  "second_url": "https://doi.org/10.1353/wp.2003.0004",
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "4f",
+  "text": "11-ئەسىرنىڭ ئوتتۇرىلىرىدا ئوتتۇرا ئاسىيا، ئىران ۋە ئىراقتا باشلانغان ئۆلىما-دۆلەت ئىتتىپاقىدىن",
+  "kind": "number",
+  "url": "https://theconversation.com/execution-for-a-facebook-post-why-blasphemy-is-a-capital-offense-in-some-muslim-countries-129685",
+  "snippet": "began in the mid-11th century in Central Asia, Iran and Iraq",
+  "tier": 2,
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "5f",
+  "text": "ئەرەب بارومېتىرىنىڭ 2023-يىلدىن 2024-يىلغىچە ئېلىپ بارغان سوراشتۇرۇشىدا كۇۋەيتلىكلەرنىڭ 85% ى، ئىئوردانىيەلىكلەرنىڭ 84% ى دېموكراتىيەنى كەمچىلىكىگە قارىماي ئەڭ ياخشى تۈزۈم دېگەن",
+  "kind": "number",
+  "url": "https://www.arabbarometer.org/wp-content/uploads/ABVIII_Democracy_EN.pdf",
+  "snippet": "it remains the best system of governance. This perception is strongest in Kuwait (85 percent) and Jordan (84 percent)",
+  "tier": 1,
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "5g",
+  "text": "ماۋرىتانىيە ۋە ئىئوردانىيەدە كۆپچىلىك پارتىيە ۋە سايلام بولمىسىمۇ شەرىئەت تۈزۈمىنى قوللايدىغانلىقىنى",
+  "kind": "fact",
+  "url": "https://www.arabbarometer.org/wp-content/uploads/ABVIII_Democracy_Political_System_Pref_ENG.pdf",
+  "snippet": "Mauritania and Jordan, majorities say they would support a system governed in this manner even if it excluded political parties and elections",
+  "tier": 1,
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "6b",
+  "text": "نيۇتون كىمىيا-ئالخىمىيە ۋە ئىلاھىيەتكە ماتېماتىكا ۋە فىزىكىدىن ئاز كۈچ سەرپ قىلمىغان",
+  "kind": "fact",
+  "url": "https://plato.stanford.edu/entries/newton/",
+  "snippet": "he put no less effort into chemical and alchemical research and into theology and biblical studies than he put into mathematics and physics",
+  "tier": 1,
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "6f",
+  "text": "«دىن بىلەن ئىلىم ئارىسىدا توقۇنۇش يوق»",
+  "kind": "fact",
+  "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Lemaitre/",
+  "snippet": "'There is no conflict between religion and science,' Lemaitre has been telling audiences",
+  "tier": 2,
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "2a",
+  "text": "پادىشاھ بۈگۈنمۇ ئەنگلىيە چېركاۋىنىڭ ئالىي باشقۇرغۇچىسى",
+  "kind": "fact",
+  "url": "https://www.royal.uk/the-king-and-faith",
+  "snippet": "Defender of the Faith and Supreme Governor of the Church of England",
+  "tier": 1,
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "6a",
+  "text": "2009-يىلدىكى سوراشتۇرۇشتا ئامېرىكىلىق ئالىملارنىڭ 33% ى خۇداغا، 18% ى باشقا ئالىي كۈچكە ئىشىنىدىغانلىقىنى، 41% ى ھېچقايسىسىغا ئىشەنمەيدىغانلىقىنى ئېيتقان",
+  "kind": "number",
+  "url": "https://www.pewresearch.org/politics/2009/07/09/section-4-scientists-politics-and-religion/",
+  "snippet": "(33%) say they believe in God, while 18% say they believe in a universal spirit or higher power and 41% say they don’t believe in either",
+  "tier": 1,
+  "second_url": "https://www.pewresearch.org/religion/2009/11/05/scientists-and-belief/markdown",
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "D01",
+  "text": "ئىلگىرىكى سىياسەت دائىرىسى زامانىۋى دۆلەتنىڭ ھەممە يەرگە يېتىدىغان قولىغا سېلىشتۇرغاندا ناھايىتى چەكلىك ئىدى",
+  "kind": "view",
+  "url": "https://coherenceoftheincoherence.substack.com/p/the-possibility-of-hallaqs-impossible-state",
+  "snippet": "in pre-modern Islam, the extent of the domain of siyasa (even where it did receive the accommodation of jurists) was very limited in comparison to the all-pervasive reach of the modern state",
+  "who": "ئېدۋارد موئاد",
+  "tier": 2,
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "L07f",
+  "text": "ئۇنىڭ بىر قىسمىنى ئېلىپ، قالغىنىنى تاشلىغىلى بولمايدۇ",
+  "kind": "view",
+  "url": "https://nohoudh-center.com/dialogs/%D8%B3%D8%AC%D8%A7%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AD%D9%8A%D9%84%D8%A9-%D8%B1%D8%AF%D9%88%D8%AF-%D9%88%D8%AA%D8%B9%D9%82%D9%8A%D8%A8%D8%A7%D8%AA-%D8%AD%D9%88%D8%A7%D8%B1-%D9%85%D8%B9-%D9%88%D8%A7%D8%A6%D9%84-%D8%AD%D9%84%D8%A7%D9%82",
+  "snippet": "ولا يمكن للمسلمين أن يأخذوا أجزاء من الدولة الحديثة وأن يتركوا أجزاء أخرى",
+  "who": "ۋائىل ھەللاق",
+  "tier": 2,
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "D05",
+  "text": "دۆلەتنىڭ شەرىئەت قائىدىلىرىدىن بىرلا مىللىي كودېكس قوبۇل قىلىشىنى شەرىئەتنىڭ مەنىسى ۋە ئەمەلىيىتىدىكى ئىنقىلابىي ئۆزگىرىش",
+  "kind": "view",
+  "url": "https://law-journals-books.vlex.com/vid/what-can-the-islamic-874295635",
+  "snippet": "A sovereign state adopting as its national law a single legal code, even if informed by traditional Islamic legal rules, was a revolutionary transformation of the meaning and practice of the shariʿa.",
+  "who": "ئاندرېۋ مارچ",
+  "tier": 2,
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "B13",
+  "text": "جامائەت مەنپەئەتى ئۈچۈن قانۇن تۈزۈش خۇدا قانۇنىنىڭ بىر قىسمى بولسا، ئىنسان قانۇنى بىلەن خۇدا قانۇنى ئارىسىدا تەبىئىي توقۇنۇش يوق",
+  "kind": "view",
+  "url": "https://www.law.nyu.edu/sites/default/files/upload_documents/Islamic%20Constitutional%20-%20Quraishi-Landes%202016.pdf",
+  "snippet": "if human lawmaking in the interest of the public good is part of God’s Law, then there is no inherent conflict between human lawmaking and God’s Law",
+  "who": "ئەسىفە قۇرەيشى-لاندېس",
+  "tier": 2,
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "B14",
+  "text": "دۆلەت كۈچىگە تايانغان «شەرىئەت قانۇنچىلىقى» نى پۈتۈنلەي زامانىۋى ئىجاد",
+  "kind": "view",
+  "url": "https://www.law.nyu.edu/sites/default/files/upload_documents/Islamic%20Constitutional%20-%20Quraishi-Landes%202016.pdf",
+  "snippet": "This is why “sharia legislation” is a wholly modern, post-colonial invention: it relies upon the centralized power of the nation-state to exist.",
+  "who": "ئەسىفە قۇرەيشى-لاندېس",
+  "tier": 2,
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "o1",
+  "text": "ب د ت كىشىلىك ھوقۇق ئىشخانىسى 2022-يىلى ئۇيغۇر ۋە باشقا مۇسۇلمانلارغا قارىتا «ئېغىر كىشىلىك ھوقۇق دەپسەندىچىلىكى» سادىر قىلىنغان",
+  "kind": "number",
+  "url": "https://news.un.org/en/story/2022/08/1125932",
+  "snippet": "has concluded that “serious human rights violations” against the Uyghur and “other predominantly Muslim communities” have been committed",
+  "tier": 1,
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "a3",
+  "kind": "analysis",
+  "text": "بىز كۆرگەن پارچە ۋە نەقىللەردە ھەللاق زامانىۋى دۆلەتنىڭ خەتىرىنى كۈچلۈك ئاگاھلاندۇرىدۇ، ئەمما ھەر قانداق ئىسلامىي دۆلەتنىڭ ئىمكانسىزلىقىنى ئىسپاتلىمايدۇ",
+  "basis": [
+   "B15",
+   "A21",
+   "1b"
+  ],
+  "confidence": "ottura",
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "a4",
+  "kind": "analysis",
+  "text": "شەرىئەت بىلەن دۆلەت ھوقۇقىنىڭ ئارىلىشىشى ياۋروپا مۇستەملىكىسىدىن بۇرۇنمۇ مۇھىم كۆلەمدە بولغان",
+  "basis": [
+   "B02",
+   "B06"
+  ],
+  "confidence": "yuqiri",
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "a5",
+  "kind": "analysis",
+  "text": "پىكرىمىزنى ئۆزگەرتىدىغان دەلىل مۇنداق بولىدۇ: مۇستەقىل سوتى ۋە ئەركىن سايلىمى بار شارائىتتا سىنالغان بىر نەچچە ئىسلامىي ئاساسىي قانۇننىڭ ھەممىسى ئوخشاش قۇرۇلمىلىق سەۋەب بىلەن يىقىلسا",
+  "basis": [
+   "7n",
+   "A21"
+  ],
+  "confidence": "ottura",
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "8c",
+  "text": "شۇ دۆلەتلەردىن بېنگال ۋە مالىنى V-Dem نىڭ 2026-يىلدىكى دوكلاتى يېپىق مۇستەبىت تۈزۈملەر قاتارىغا قويىدۇ",
+  "kind": "number",
+  "url": "https://www.v-dem.net/documents/75/V-Dem_Institute_Democracy_Report_2026_lowres.pdf",
+  "snippet": "The number of closed autocracies is increasing from 22 in 2019 to 35 in 2025",
+  "tier": 1,
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "q1",
+  "kind": "quran",
+  "ref": "4:58",
+  "text": "إِنَّ اللَّهَ يَأْمُرُكُمْ أَن تُؤَدُّوا الْأَمَانَاتِ إِلَىٰ أَهْلِهَا وَإِذَا حَكَمْتُم بَيْنَ النَّاسِ أَن تَحْكُمُوا بِالْعَدْلِ",
+  "cite": "نىسا سۈرىسى، 4:58",
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "h1",
+  "kind": "hadith",
+  "book": "bukhari",
+  "number": "7138",
+  "grade": "سەھىھ توپلام",
+  "text": "فَالإِمَامُ الَّذِي عَلَى النَّاسِ رَاعٍ وَهْوَ مَسْئُولٌ عَنْ رَعِيَّتِهِ",
+  "cite": "سەھىھۇلبۇخارىي، 7138",
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "h2",
+  "kind": "hadith",
+  "book": "muslim",
+  "number": "4521",
+  "grade": "سەھىھ توپلام",
+  "text": "أَنْزِلْهُمْ عَلَى حُكْمِكَ فَإِنَّكَ لاَ تَدْرِي أَتُصِيبُ حُكْمَ اللَّهِ فِيهِمْ أَمْ لاَ",
+  "cite": "سەھىھ مۇسلىم، 1731 (ئامبار نومۇرى 4521)",
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "med1",
+  "kind": "fact",
+  "text": "وَإِنَّ يَهُودَ بَنِي عَوْفٍ أُمَّةٌ مَعَ الْمُؤْمِنِينَ ، لِلْيَهُودِ دِينُهُمْ ، وَلِلْمُسْلِمِينَ دِينُهُمْ",
+  "url": "https://hadithunlocked.com/ibnhisham:584",
+  "tier": 2,
+  "snippet": "وَإِنَّ يَهُودَ بَنِي عَوْفٍ أُمَّةٌ مَعَ الْمُؤْمِنِينَ ، لِلْيَهُودِ دِينُهُمْ ، وَلِلْمُسْلِمَيْنِ دِينُهُمْ",
+  "note": "تور نۇسخىسىدىكى ھەرىكە خاتالىقى (لِلْمُسْلِمَيْنِ، «ئىككى مۇسۇلمان») تۈزىتىلدى، snippet ئەسلىدىكىدەك.",
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "s1",
+  "kind": "scholar",
+  "book": "turuq-hukmiyye",
+  "text": "السِّيَاسَةُ مَا كَانَ فِعْلًا يَكُونُ مَعَهُ النَّاسُ أَقْرَبَ إلَى الصَّلَاحِ، وَأَبْعَدَ عَنْ الْفَسَادِ، وَإِنْ لَمْ يَضَعْهُ الرَّسُولُ - صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ -، وَلَا نَزَلَ بِهِ وَحْيٌ",
+  "cite": "ئىبنى ئەقىل (ئىبنۇلقەييىم نەقلى)، «الطرق الحكمية في السياسة الشرعية»، 6-فەسىل",
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "s2",
+  "kind": "scholar",
+  "book": "turuq-hukmiyye",
+  "text": "فَعُمُومُ الْوِلَايَاتِ وَخُصُوصُهَا، وَمَا يَسْتَفِيدُهُ الْمُتَوَلِّي بِالْوِلَايَةِ: يَتَلَقَّى مِنْ الْأَلْفَاظِ وَالْأَحْوَالِ وَالْعُرْفِ، وَلَيْسَ لِذَلِكَ حَدٌّ فِي الشَّرْعِ",
+  "cite": "ئىبنۇلقەييىم، «الطرق الحكمية في السياسة الشرعية»، 98-فەسىل",
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "s4",
+  "kind": "scholar",
+  "book": "ehkam-mawerdi",
+  "text": "قد رأيت الأعاجم يدونون ديوانًا لهم، فدوّن أنت لنا ديوانًا",
+  "cite": "ماۋەردىي، «الأحكام السلطانية»، 18-باب (دىۋان)",
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "s5",
+  "kind": "scholar",
+  "book": "ghiyasi",
+  "text": "مَنْ ظَنَّ أَنَّ الشَّرِيعَةَ تُتَلَقَّى مِنِ اسْتِصْلَاحِ الْعُقَلَاءِ، وَمُقْتَضَى رَأْيِ الْحُكَمَاءِ، فَقَدْ رَدَّ الشَّرِيعَةَ",
+  "cite": "جۇۋەينىي، «غياث الأمم في التياث الظلم»، 323-بۆلەك",
+  "collected_by": "yazghuchi"
+ },
+ {
+  "id": "b1",
+  "kind": "qb",
+  "text": "كۆيەر ئوت تۈرۇر كۈچ ياغۇسا كۆيەر\nتۆرۈ سۇۋ تۇرۇر ئاقسا نىمەت ئۆنەر",
+  "book": "qb-xezine",
+  "couplet": "2032",
+  "page": "332",
+  "cite": "يۈسۈپ خاس ھاجىپ، «قۇتادغۇ بىلىك»، 2032-بېيىت؛ ئابدۇشۈكۈر مۇھەممەتئىمىن، «قۇتادغۇ بىلىك» خەزىنىسى، 332-بەت",
+  "collected_by": "yazghuchi"
+ }
+]
